@@ -20,7 +20,7 @@ Laporan ini rutin dibuat setiap semester oleh Subbagian Registrasi dan Statistik
 Berikut adalah laporan semester Subbagian Registrasi dan Statisik. Silahkan klik :
 
 - 2026-2027 [**Ganjil**](https://tirtareg.github.io/262701/) - Genap
-- 2025-2026 [**Ganjil**](https://tirtareg.github.io/252601/) - Genap
+- 2025-2026 [**Ganjil**](https://tirtareg.github.io/252601/) - [**Genap**](https://tirtareg.github.io/252602/)
 - 2024-2025 [**Ganjil**](https://tirtareg.github.io/242501/) - [**Genap**](https://tirtareg.github.io/242502/)
 - 2023-2024 [**Ganjil**](https://tirtareg.github.io/232401/) - [**Genap**](https://tirtareg.github.io/232402/)
 - 2022-2023 [**Ganjil**](https://tirtareg.github.io/222301) - [**Genap**](https://tirtareg.github.io/222302/)
