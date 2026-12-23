@@ -1,0 +1,33 @@
+---
+title: Penyesuaian UKT Semester Genap 2026/2027
+author: registrasi
+date: '2026-12-21'
+slug: []
+categories:
+  - ''
+tags:
+  - penyesuaian ukt
+description: ''
+thumbnail: ''
+draft: true
+---
+
+### 3. **Penyesuaian UKT 50%**
+
+Penyesuaian UKT 50% hanya dibuka di semester ganjil. Berikut adalah persyaratan untuk Penyesuaian UKT 50%:
+
+- Pada semester ganjil, mahasiswa berada pada semester 9 (**angkatan 2022**) bagi mahasiswa S1 dan semester 7 (**angkatan 2023**) bagi mahasiswa D3 dan hanya akan mengambil **Mata Kuliah Tugas Akhir/Skripsi** (6 Sks) serta **tidak ada mata kuliah lain pada semester ganjil tersebut**.
+- Jika pada semester ganjil mahasiswa tidak bisa menyelesaikan sampai sidang skripsi/tugas akhir, maka UKT akan dikembalikan ke UKT awal di semester berikutnya.
+- Tidak berlaku bagi kelompok UKT K1 (Rp500.000,00) dan K2 (Rp1.000.000,00)
+- Tidak berlaku bagi yang UKT Yatim (Yatim Piatu)
+
+Berikut adalah berkas-berkas yang harus disiapkan :
+
+- Surat Pernyataan bermaterai yang menyatakan sudah menyelesaikan perkuliahan dan hanya akan mengambil Mata Kuliah Tugas Akhir/Skripsi di semester ganjil TA 2026/2027 dan diketahui oleh Dosen Wali dan Kepala Program Studi. Format Surat Pernyataan bisa diunduh setelah anda masuk ke dalam formulir pendaftaran (***login*** **menggunakan email Untirta pendaftar**). [**Unduh Surat**](https://drive.google.com/file/d/1SSxjgBPHsKHZJ-ybS_hZaQWeeKnIyBQB/view?usp=sharing)
+- KRS manual yang diketahui/ditandatangani oleh Dosen Wali. [**Unduh KRS**](https://drive.google.com/file/d/1bxYsrjeYclcQIaE0-0uMLTPEGLGtmMO-/view?usp=sharing)
+- Transkrip nilai terbaru (sampai dengan semester genap TA 2025/2026)
+- Ketiga dokumen asli di atas dibuat dalam format PDF. **Jika ditemukan manipulasi/pemalsuan dokumen akan diproses sesuai sangsi yang berlaku**.
+
+Pendaftaran penyesuaian UKT 50% dilakukan dengan mengisi formulir berikut **menggunakan akun email Untirta pendaftar (nim\@untirta.ac.id)** dari tanggal **04 - 06 Juli 2026 pukul 16.00 WIB.**
+
+![](images/daftar.jpg){target="_blank" width="90"}
