@@ -52,8 +52,8 @@ Berikut adalah berkas-berkas yang harus disiapkan:
 
 Pendaftaran penyesuaian UKT Kelompok Yatim dan Yatim Piatu dilakukan dengan mengisi formulir berikut **menggunakan akun email Untirta pendaftar** dari tanggal **04 - 08 Januari 2027 pukul 16.00 WIB**.
 
-1.  Sebelum Angkatan 2024 daftar **di sini** (akun email **nim\@untirta.ac.id**)
-2.  Angkatan 2024 dan 2025 daftar **di sini** (akun email **nim\@student.untirta.ac.id**)
+1.  Sebelum Angkatan 2024 daftar [**di sini**](https://forms.gle/dw6r1qZrmUox7hpTA) (akun email **nim\@untirta.ac.id**)
+2.  Angkatan 2024 dan 2025 daftar [**di sini**](https://forms.cloud.microsoft/r/RVq8yvhuq1) (akun email **nim\@student.untirta.ac.id**)
 
 ### **2. Penyesuaian UKT (PHK/Pensiun/Sakit Permanen)**
 
@@ -74,8 +74,8 @@ c.  Persyaratan khusus dalam format PDF (**pilih salah satu sesuai dengan jenis 
 
 Pendaftaran dapat dilakukan dengan mengisi formulir berikut **menggunakan akun email Untirta pendaftar** dari tanggal **04 - 08 Januari 2027 pukul 16.00 WIB.**
 
-1.  Sebelum Angkatan 2024 daftar **di sini** (akun email **nim\@untirta.ac.id**)
-2.  Angkatan 2024 dan 2025 daftar **di sini** (akun email **nim\@student.untirta.ac.id**)
+1.  Sebelum Angkatan 2024 daftar [**di sini**](https://forms.gle/dw6r1qZrmUox7hpTA) (akun email **nim\@untirta.ac.id**)
+2.  Angkatan 2024 dan 2025 daftar [**di sini**](https://forms.cloud.microsoft/r/RVq8yvhuq1) (akun email **nim\@student.untirta.ac.id**)
 
 ### 3. **Pengurangan UKT 10%**
 
@@ -94,7 +94,7 @@ Berikut adalah berkas-berkas yang harus disiapkan :
 
 Pendaftaran Pengurangan UKT 10% dilakukan dengan mengisi formulir berikut **menggunakan akun email Untirta pendaftar (nim\@untirta.ac.id)** dari tanggal **04 - 08 Januari 2027 pukul 16.00 WIB.**
 
-![](images/daftar.jpg){target="_blank" width="90"}
+[![](images/daftar.jpg){target="_blank" width="90"}](https://forms.gle/dw6r1qZrmUox7hpTA)
 
 ```{r message=FALSE, warning=FALSE, include=FALSE}
 Sys.setlocale("LC_TIME", "IND") 
