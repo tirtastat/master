@@ -16,7 +16,8 @@ draft: false
 Universitas Sultan Ageng Tirtayasa kembali mengeluarkan kebijakan penyesuaian UKT untuk periode Semester Genap Tahun Akademik 2026/2027. Sebelum melakukan pendaftaran penyesuaian UKT, mahasiswa diharapkan mencermati dan memahami ketentuan-ketentuan berikut.
 
 1.  Penyesuaian UKT hanya diberikan kepada mahasiswa program sarjana dan diploma **yang aktif** Angkatan 2025 dan angkatan sebelumnya yang mengajukan permohonan.
-2.  Penyesuaian UKT yang dapat dimohonkan oleh mahasiswa :
+2.  **Mahasiswa penerima Beasiswa tidak bisa mendaftar penyesuaian UKT.**
+3.  Penyesuaian UKT yang dapat dimohonkan oleh mahasiswa :
     a.  **Perubahan Kelompok UKT Per-semester**; **wajib mengajukan** ulang di setiap semester.
         1.  Perubahan Kelompok UKT bagi Yatim,
         2.  Perubahan Kelompok UKT bagi orang tua (penanggung jawab) terkena PHK.
@@ -24,9 +25,8 @@ Universitas Sultan Ageng Tirtayasa kembali mengeluarkan kebijakan penyesuaian UK
         1.  Orang Tua Sakit Permanen sehingga tidak bisa melaksanakan aktifitas,
         2.  Orang Tua Pensiun,
         3.  Pengurangan UKT 10%
-3.  Penyesuaian UKT Kelompok Yatim dan Yatim Piatu tidak berlaku bagi yang UKT kategori I (Rp. 500.000) dan II (Rp. 1.000.000)
-4.  **Mahasiswa jalur MANDIRI dengan UKT kategori 3 tidak bisa mendaftar penyesuaian UKT (karena UKT minimal adalah K3)**.
-5.  **Mahasiswa penerima Beasiswa tidak bisa mendaftar penyesuaian UKT.**
+4.  Penyesuaian UKT Kelompok Yatim dan Yatim Piatu tidak berlaku bagi yang UKT kategori I (Rp. 500.000) dan II (Rp. 1.000.000)
+5.  **Mahasiswa jalur MANDIRI dengan UKT kategori 3 tidak bisa mendaftar penyesuaian UKT (karena UKT minimal adalah K3)**.
 6.  SEMUA DOKUMEN PENDUKUNG / SURAT KETERANGAN HARUS DOKUMEN TERBARU **(DITANDATANGANI BULAN DESEMBER 2026 atau JANUARI 2027)**
 
 > **Bagi yang kesulitan dalam melakukan pendaftaran, perhatikan hal-hal berikut:**
@@ -81,7 +81,7 @@ Pendaftaran dapat dilakukan dengan mengisi formulir berikut **menggunakan akun e
 
 Berikut adalah persyaratan untuk Pengurangan UKT 10%:
 
-- Minimal berada pada semester 9 (**angkatan 2022 dan sebelumnya**) bagi mahasiswa S1 dan minimal berada pada semester 7 (**angkatan 2023 dan sebelumnya**) bagi mahasiswa D3 dan hanya akan mengambil **Mata Kuliah Tugas Akhir/Skripsi** (6 Sks) serta **tidak ada mata kuliah lain pada semester ganjil tersebut**.
+- Minimal berada pada semester 9 (**angkatan 2022 dan sebelumnya**) bagi mahasiswa S1 dan minimal berada pada semester 7 (**angkatan 2023 dan sebelumnya**) bagi mahasiswa D3 dan **hanya akan** mengambil **Mata Kuliah Tugas Akhir/Skripsi** (6 Sks) serta **tidak ada mata kuliah lain pada semester genap tersebut**.
 - Tidak berlaku bagi kelompok UKT K1 (Rp500.000,00) dan K2 (Rp1.000.000,00)
 - Tidak berlaku bagi yang UKT Yatim (Yatim Piatu)
 
